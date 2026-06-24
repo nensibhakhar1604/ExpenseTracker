@@ -1,0 +1,303 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 250px;
+}
+
+.add-button {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;               /* enable flex layout */
+  align-items: center;         /* vertically center icon + text */
+  justify-content: center;     /* horizontally center content */
+  gap: 8px;                    /* space between icon and text */
+  padding: 10px 
+
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.modern-table th,
+.modern-table td {
+  padding: 14px;
+}
+
+.modern-table tr:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===================== FORM CARD ===================== */
+.form-card {
+  background: #ffffff;                   /* clean white */
+  color: #222;                           /* dark text */
+  width: 480px;                          /* big width */
+  max-height: 600px;                     /* prevent overflow */
+  padding: 40px;                         /* spacious padding */
+  border-radius: 18px;                   /* rounded corners */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25); /* premium shadow */
+  position: relative;
+  overflow-y: auto;                      /* scroll if too tall */
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===================== FORM TITLE ===================== */
+.form-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* ===================== CLOSE BUTTON ===================== */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #333;
+  transition: 0.2s;
+}
+
+.close-btn:hover {
+  color: #ff4d4f;
+}
+
+/* ===================== LABELS ===================== */
+.form-card label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* ===================== INPUTS / SELECT / DATE ===================== */
+.form-card input,
+.form-card select,
+.form-card .date-input,
+.form-card textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  margin-bottom: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+.form-card select{
+  width: 100%;
+}
+.form-card input:focus,
+.form-card select:focus,
+.form-card .date-input:focus,
+.form-card textarea:focus {
+  border-color: #0072ff;
+  box-shadow: 0 0 6px rgba(0, 114, 255, 0.3);
+}
+
+/* ===================== TEXTAREA ===================== */
+.form-card textarea {
+  min-height: 80px;       /* big enough note box */
+  /* resize: none; */
+}
+
+/* ===================== SAVE BUTTON ===================== */
+.save-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 114, 255, 0.3);
+}
+
+
+
+/* ===== TABLE FIX ===== */
+
+.table-container {
+  overflow-x: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.modern-table th,
+.modern-table td {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.modern-table th {
+  background: rgba(255, 255, 255, 0.18);
+  font-weight: 600;
+}
+
+.modern-table tr:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Columns */
+.note-cell {
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.amount-cell {
+  font-weight: bold;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+/* Actions */
+.action-col {
+  text-align: center;
+  width: 120px;
+}
+
+.icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  margin: 0 6px;
+  padding: 6px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.icon-btn.edit {
+  color: #00c6ff;
+}
+
+.icon-btn.delete {
+  color: #ff4d4f;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* No data */
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
+
+/* Total row */
+.total-row td {
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width:600px) {
+  .modern-table thead {
+    display: none; /* hide headers */
+  }
+
+  .modern-table,
+  .modern-table tbody,
+  .modern-table tr,
+  .modern-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .modern-table tr {
+    margin-bottom: 15px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .modern-table td {
+    text-align: left;
+    padding: 8px 10px;
+    position: relative;
+  }
+
+  /* Add labels before each value */
+  .modern-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 4px;
+    color: #00c6ff;
+  }
+}
